@@ -1,8 +1,17 @@
+import AmericanoImg from "../assets/Americano.png";
+import CappuccinoImg from "../assets/Cappuccino.png";
+import ColdChocolateImg from "../assets/Coldchocolate.png";
+import ExpressoImg from "../assets/Expresso.png";
+import FlatWhiteImg from "../assets/FlatWhite.png";
+import LatteImg from "../assets/Latte.png";
+import MatchaImg from "../assets/Matcha.png";
+import MochaImg from "../assets/Mocha.png";
+
 export const products = [
   {
     id: 1,
     name: "Americano",
-    image: "/src/assets/americano.png",
+    image: AmericanoImg,
     price: "$4.00",
     desc: "Smooth espresso diluted with hot water for a bold, clean taste.",
     ingredients: ["Espresso", "Hot Water"],
@@ -16,7 +25,7 @@ export const products = [
   {
     id: 2,
     name: "Cappuccino",
-    image: "/src/assets/cappuccino.png",
+    image: CappuccinoImg,
     price: "$4.50",
     desc: "Creamy foam meets rich espresso in perfect harmony.",
     ingredients: ["Espresso", "Steamed Milk", "Milk Foam"],
@@ -30,7 +39,7 @@ export const products = [
   {
     id: 3,
     name: "Cold Chocolate",
-    image: "/src/assets/cold chocolate.png",
+    image: ColdChocolateImg,
     price: "$5.00",
     desc: "Chilled chocolate blended with ice and a touch of cream.",
     ingredients: ["Chocolate", "Milk", "Ice", "Cream"],
@@ -44,7 +53,7 @@ export const products = [
   {
     id: 4,
     name: "Espresso",
-    image: "/src/assets/expresso.png",
+    image: ExpressoImg,
     price: "$3.50",
     desc: "Rich, bold shot of pure coffee energy.",
     ingredients: ["Espresso"],
@@ -58,7 +67,7 @@ export const products = [
   {
     id: 5,
     name: "Flat White",
-    image: "/src/assets/flatwhite.png",
+    image: FlatWhiteImg,
     price: "$5.25",
     desc: "Velvety microfoam poured over a double shot of espresso.",
     ingredients: ["Espresso", "Steamed Milk", "Microfoam"],
@@ -72,7 +81,7 @@ export const products = [
   {
     id: 6,
     name: "Latte",
-    image: "/src/assets/latte.png",
+    image: LatteImg,
     price: "$5.00",
     desc: "Smooth milk blended with espresso, topped with light foam.",
     ingredients: ["Espresso", "Steamed Milk", "Foam"],
@@ -86,7 +95,7 @@ export const products = [
   {
     id: 7,
     name: "Matcha",
-    image: "/src/assets/matcha.png",
+    image: MatchaImg,
     price: "$5.50",
     desc: "Premium Japanese matcha whisked with steamed milk.",
     ingredients: ["Matcha Powder", "Steamed Milk", "Sugar"],
@@ -100,7 +109,7 @@ export const products = [
   {
     id: 8,
     name: "Mocha",
-    image: "/src/assets/mocha.png",
+    image: MochaImg,
     price: "$5.75",
     desc: "Chocolate meets coffee perfection in every sip.",
     ingredients: ["Espresso", "Chocolate", "Steamed Milk", "Cream"],
